@@ -175,49 +175,63 @@ const invoices = [
   {seller:"Murillo",client:"EC Electric",num:"0032026EC",type:"T&M",monthWork:"2026-06",monthInv:"2026-07",amount:14532,hours:346,paid:true},
   {seller:"Petrus",client:"Component Assembly Systems",num:"0032026CAS",type:"NTE",monthWork:"2026-06",monthInv:"2026-07",amount:11552,hours:304,paid:true},
   {seller:"Petrus",client:"20/20 Plumbing",num:"0012026TWT",type:"T&M",monthWork:"2026-06",monthInv:"2026-07",amount:4200,hours:150,paid:true},
-  {seller:"Murillo",client:"Coastal Construction",num:"0012026CC",type:"NTE",monthWork:"2026-06",monthInv:"2026-07",amount:11962.5,hours:362.5,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0022026CC",type:"NTE",monthWork:"2026-06",monthInv:"2026-07",amount:11269.5,hours:341.5,paid:false},
+  {seller:"Murillo",client:"Coastal Construction",num:"0012026CC",type:"NTE",monthWork:"2026-06",monthInv:"2026-07",amount:11962.5,hours:362.5,paid:true},
+  {seller:"Murillo",client:"Coastal Construction",num:"0022026CC",type:"NTE",monthWork:"2026-06",monthInv:"2026-07",amount:11269.5,hours:341.5,paid:true},
   {seller:"Murillo",client:"Moss",num:"0022026MOSS",type:"NTE",monthWork:"2026-06",monthInv:"2026-07",amount:12260,hours:306.5,paid:true},
-  {seller:"Petrus",client:"CESG",num:"0072026CESG",type:"T&M",monthWork:"2026-07",monthInv:"2026-08",amount:28481,hours:749.5,paid:false},
-  {seller:"Petrus",client:"Component Assembly Systems",num:"0042026CAS",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:2185,hours:57.5,paid:false},
-  {seller:"Petrus",client:"ArcoMurray",num:"0062025ARCO",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:10469,hours:275.5,paid:false},
-  {seller:"Murillo",client:"EC Electric",num:"0042026EC",type:"T&M",monthWork:"2026-07",monthInv:"2026-08",amount:504,hours:12,paid:false},
-  {seller:"Murillo",client:"EC Electric",num:"0062026EC",type:"T&M",monthWork:"2026-07",monthInv:"2026-08",amount:10521,hours:250.5,paid:false},
-  {seller:"Murillo",client:"EC Electric",num:"0052026EC",type:"T&M",monthWork:"2026-07",monthInv:"2026-08",amount:31941,hours:760.5,paid:false},
-  {seller:"Murillo",client:"Moss",num:"0062026MOSS",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:3520,hours:88,paid:false},
-  {seller:"Murillo",client:"Moss",num:"0042026MOSS",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:4860,hours:162,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0032026CC",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:13183.5,hours:399.5,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0042026CC",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:15592.5,hours:472.5,paid:false},
-  {seller:"Petrus",client:"Hedrick Brothers Construction",num:"0022026HB",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:2600,hours:65,paid:false},
-  {seller:"Petrus",client:"Hedrick Brothers Construction",num:"0012026HB",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:4240,hours:106,paid:false},
+  {seller:"Petrus",client:"CESG",num:"0072026CESG",type:"T&M",monthWork:"2026-07",monthInv:"2026-08",amount:28481,hours:749.5,paid:true},
+  {seller:"Petrus",client:"Component Assembly Systems",num:"0042026CAS",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:2185,hours:57.5,paid:true},
+  {seller:"Petrus",client:"ArcoMurray",num:"0062025ARCO",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:10469,hours:275.5,paid:true,received:9422.1},
+  {seller:"Murillo",client:"EC Electric",num:"0042026EC",type:"T&M",monthWork:"2026-07",monthInv:"2026-08",amount:504,hours:12,paid:true},
+  {seller:"Murillo",client:"EC Electric",num:"0062026EC",type:"T&M",monthWork:"2026-07",monthInv:"2026-08",amount:10521,hours:250.5,paid:true},
+  {seller:"Murillo",client:"EC Electric",num:"0052026EC",type:"T&M",monthWork:"2026-07",monthInv:"2026-08",amount:31941,hours:760.5,paid:true},
+  {seller:"Murillo",client:"Moss",num:"0062026MOSS",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:3520,hours:88,paid:true},
+  {seller:"Murillo",client:"Moss",num:"0042026MOSS",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:4860,hours:162,paid:true},
+  {seller:"Murillo",client:"Coastal Construction",num:"0032026CC",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:13183.5,hours:399.5,paid:true},
+  {seller:"Murillo",client:"Coastal Construction",num:"0042026CC",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:15592.5,hours:472.5,paid:true},
+  {seller:"Petrus",client:"Hedrick Brothers Construction",num:"0022026HB",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:2600,hours:65,paid:true},
+  {seller:"Petrus",client:"Hedrick Brothers Construction",num:"0012026HB",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:4240,hours:106,paid:true},
   {seller:"Giuseppe",client:"K&S Air Conditioning",num:"0012026KS",type:"NTE",monthWork:"2026-07",monthInv:"2026-08",amount:2800,hours:80,paid:true},
   {seller:"Giuseppe",client:"K&S Air Conditioning",num:"0022026KS",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:5600,hours:160,paid:true},
-  {seller:"Petrus",client:"ArcoMurray",num:"0072026ARCO",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:5985,hours:157.5,paid:false},
-  {seller:"Petrus",client:"CESG",num:"0082026CESG",type:"T&M",monthWork:"2026-08",monthInv:"2026-09",amount:15333,hours:403.5,paid:false},
-  {seller:"Petrus",client:"CESG",num:"0092026CESG",type:"T&M",monthWork:"2026-08",monthInv:"2026-09",amount:1862,hours:49,paid:false},
+  {seller:"Petrus",client:"ArcoMurray",num:"0072026ARCO",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:5985,hours:157.5,paid:true,received:4788},
+  {seller:"Petrus",client:"CESG",num:"0082026CESG",type:"T&M",monthWork:"2026-08",monthInv:"2026-09",amount:15333,hours:403.5,paid:true},
+  {seller:"Petrus",client:"CESG",num:"0092026CESG",type:"T&M",monthWork:"2026-08",monthInv:"2026-09",amount:1862,hours:49,paid:true},
   {seller:"Murillo",client:"EC Electric",num:"0072026EC",type:"T&M",monthWork:"2026-08",monthInv:"2026-09",amount:31143,hours:741.5,paid:true},
   {seller:"Murillo",client:"EC Electric",num:"0082026EC",type:"T&M",monthWork:"2026-08",monthInv:"2026-09",amount:14028,hours:334,paid:true},
   {seller:"Petrus",client:"Component Assembly Systems",num:"0052026CAS",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:551,hours:14.5,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0052026CC",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:10767,hours:291,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0062026CC",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:3293,hours:89,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0072026CC",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:3465,hours:105,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0082026CC",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:2112,hours:64,paid:false},
+  {seller:"Murillo",client:"Coastal Construction",num:"0052026CC",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:10767,hours:291,paid:true,received:9690.3},
+  {seller:"Murillo",client:"Coastal Construction",num:"0062026CC",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:3293,hours:89,paid:true,received:2963.7},
+  {seller:"Murillo",client:"Coastal Construction",num:"0072026CC",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:3465,hours:105,paid:true},
+  {seller:"Murillo",client:"Coastal Construction",num:"0082026CC",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:2112,hours:64,paid:true},
   {seller:"Murillo",client:"Moss",num:"0072026MOSS",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:9720,hours:243,paid:true},
-  {seller:"Petrus",client:"Hedrick Brothers Construction",num:"0032026HB",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:6600,hours:165,paid:false},
-  {seller:"Petrus",client:"Hedrick Brothers Construction",num:"0042026HB",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:440,hours:11,paid:false},
-  {seller:"Petrus",client:"Atlas Mechanical",num:"0012026ATLAS",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:1610,hours:46,paid:false},
+  {seller:"Petrus",client:"Hedrick Brothers Construction",num:"0032026HB",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:6600,hours:165,paid:true},
+  {seller:"Petrus",client:"Hedrick Brothers Construction",num:"0042026HB",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:440,hours:11,paid:true},
+  {seller:"Petrus",client:"Atlas Mechanical",num:"0012026ATLAS",type:"NTE",monthWork:"2026-08",monthInv:"2026-09",amount:1610,hours:46,paid:true},
   {seller:"Petrus",client:"ArcoMurray",num:"0082026ARCO",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:8778,hours:231,paid:false},
   {seller:"Petrus",client:"CESG",num:"0102026CESG",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:5795,hours:152.5,paid:false},
   {seller:"Petrus",client:"CESG",num:"0112026CESG",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:4180,hours:110,paid:false},
   {seller:"Petrus",client:"CESG",num:"0122026CESG",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:11837,hours:311.5,paid:false},
-  {seller:"Murillo",client:"EC Electric",num:"0092026EC",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:42210,hours:1005,paid:false},
-  {seller:"Murillo",client:"EC Electric",num:"0102026EC",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:33390,hours:795,paid:false},
-  {seller:"Petrus",client:"20/20 Plumbing",num:"0022026TWT",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:4028,hours:106,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0092026CC",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:1073,hours:29,paid:false},
-  {seller:"Murillo",client:"Coastal Construction",num:"0102026CC",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:518,hours:14,paid:false},
+  {seller:"Murillo",client:"EC Electric",num:"0092026EC",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:42210,hours:1005,paid:true},
+  {seller:"Murillo",client:"EC Electric",num:"0102026EC",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:33390,hours:795,paid:true},
+  {seller:"Petrus",client:"20/20 Plumbing",num:"0022026TWT",type:"T&M",monthWork:"2026-09",monthInv:"2026-10",amount:4028,hours:106,paid:true},
+  {seller:"Murillo",client:"Coastal Construction",num:"0092026CC",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:1073,hours:29,paid:true,received:965.7},
+  {seller:"Murillo",client:"Coastal Construction",num:"0102026CC",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:518,hours:14,paid:true,received:466.2},
   {seller:"Murillo",client:"Coastal Construction",num:"0112026CC",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:1089,hours:33,paid:false},
-  {seller:"Murillo",client:"Moss",num:"0082026MOSS",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:10800,hours:270,paid:false},
-  {seller:"Petrus",client:"Atlas Mechanical",num:"0022026ATLAS",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:8785,hours:251,paid:false},
+  {seller:"Murillo",client:"Moss",num:"0082026MOSS",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:10800,hours:270,paid:true},
+  {seller:"Petrus",client:"Atlas Mechanical",num:"0022026ATLAS",type:"NTE",monthWork:"2026-09",monthInv:"2026-10",amount:8785,hours:251,paid:true},
+  {seller:"Petrus",client:"ArcoMurray",num:"0092026ARCO",type:"NTE",monthWork:"2026-10",monthInv:"2026-11",amount:798,hours:21,paid:false},
+  {seller:"Petrus",client:"ArcoMurray",num:"0102026ARCO",type:"NTE",monthWork:"2026-10",monthInv:"2026-11",amount:1045,hours:27.5,paid:false},
+  {seller:"Petrus",client:"CESG",num:"0132026CESG",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:456,hours:12,paid:false},
+  {seller:"Petrus",client:"CESG",num:"0142026CESG",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:48602,hours:1279,paid:false},
+  {seller:"Petrus",client:"CESG",num:"0152026CESG",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:1558,hours:41,paid:false},
+  {seller:"Murillo",client:"EC Electric",num:"0112026EC",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:53508,hours:1274,paid:false},
+  {seller:"Murillo",client:"EC Electric",num:"0122026EC",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:52668,hours:1254,paid:false},
+  {seller:"Petrus",client:"Component Assembly Systems",num:"0062026CAS",type:"NTE",monthWork:"2026-10",monthInv:"2026-11",amount:4780,hours:119.5,paid:false},
+  {seller:"Petrus",client:"20/20 Plumbing",num:"0032026TWT",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:741,hours:19.5,paid:false},
+  {seller:"Murillo",client:"Coastal Construction",num:"0122026CC",type:"NTE",monthWork:"2026-10",monthInv:"2026-11",amount:166.5,hours:4.5,paid:false},
+  {seller:"Murillo",client:"Moss",num:"0092026MOSS",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:7280,hours:182,paid:false},
+  {seller:"Murillo",client:"Moss",num:"0102026MOSS",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:6195,hours:177,paid:false},
+  {seller:"Petrus",client:"Atlas Mechanical",num:"0032026ATLAS",type:"NTE",monthWork:"2026-10",monthInv:"2026-11",amount:11322.5,hours:323.5,paid:false},
+  {seller:"Murillo",client:"Kalesnikoff",num:"0012026KLF",type:"NTE",monthWork:"2026-10",monthInv:"2026-11",amount:1925,hours:55,paid:false},
 ];
 
 const pipelines = [
@@ -950,27 +964,80 @@ function App(){
 
     // REVENUE TAB
     tab==="revenue"&&React.createElement('div',null,
-      React.createElement('div',{style:{fontSize:12,color:"var(--text-secondary)",marginBottom:"0.75rem",lineHeight:1.6}},"Actual work invoiced to clients. Separate from quotes — this is money we've generated. T&M contracts (like CESG and EC Electric) are billed monthly and grow over time, so invoiced totals will exceed the original NTE quote amount. That's expected."),
+      React.createElement('div',{style:{fontSize:12,color:"var(--text-secondary)",marginBottom:"0.75rem",lineHeight:1.6}},"Actual work invoiced to clients. Separate from quotes — this is money we've generated. T&M contracts (like CESG and EC Electric) are billed monthly and grow over time, so invoiced totals will exceed the original NTE quote amount. That's expected. Collected is cash received so far; partially paid invoices count only what has been received."),
       (()=>{
         const total=invoices.reduce((s,i)=>s+i.amount,0);
-        const sellerTotals=SELLERS.map(s=>({s,amt:invoices.filter(i=>i.seller===s).reduce((a,i)=>a+i.amount,0)}));
-        const clients=[...new Set(invoices.map(i=>i.client))];
+        const collectedOf=i=>i.paid?(i.received!==undefined?i.received:i.amount):0;
+        const collected=invoices.reduce((s,i)=>s+collectedOf(i),0);
+        const paidCount=invoices.filter(i=>i.paid).length;
+        // NTP = approved quotes. Quote client names -> invoice client names where they differ.
+        const QCLIENT={"Component Assembly":"Component Assembly Systems","Hedricks Brothers":"Hedrick Brothers Construction","Moss & Associates":"Moss"};
+        const qc=n=>QCLIENT[n]||n;
+        const approvedQ=quotes.filter(q=>q.status==="Approved");
+        const clients=[...new Set([...invoices.map(i=>i.client),...approvedQ.map(q=>qc(q.client))])];
         const byClient=clients.map(c=>{
           const rows=invoices.filter(i=>i.client===c);
+          const aq=approvedQ.filter(q=>qc(q.client)===c);
+          // T&M client = every invoice is T&M (or, with no invoices yet, the approved quote is T&M) -> NTP left empty
+          const tm=rows.length?rows.every(i=>i.type==="T&M"):aq.some(q=>/^T&M/.test(q.project));
           const amt=rows.reduce((s,i)=>s+i.amount,0);
-          return{c,amt,seller:rows[0].seller,invoices:rows.length};
-        }).sort((a,b)=>b.amt-a.amt);
+          const col=rows.reduce((s,i)=>s+collectedOf(i),0);
+          const ntp=(tm||!aq.length)?null:aq.reduce((s,q)=>s+q.amount,0);
+          return{c,amt,col,ntp,tm,seller:(rows[0]||aq[0]).seller,invoices:rows.length};
+        }).sort((a,b)=>b.amt-a.amt||(b.ntp||0)-(a.ntp||0));
+        const ntpTotal=byClient.reduce((s,r)=>s+(r.ntp||0),0);
+        const ntpLeft=byClient.reduce((s,r)=>s+(r.ntp!==null?Math.max(r.ntp-r.amt,0):0),0);
+        const awaiting=total-collected;
+        const barTot=collected+awaiting+ntpLeft;
+        const pctOf=v=>(barTot?v/barTot*100:0);
+        const seg=(v,bg,fg)=>v>0?React.createElement('div',{style:{width:pctOf(v)+"%",background:bg,color:fg,display:"flex",alignItems:"center",justifyContent:"center",fontSize:12,fontWeight:600,whiteSpace:"nowrap",overflow:"hidden"}},pctOf(v)>=9?fmt$(v):""):null;
+        const legend=(bg,label,val,note)=>React.createElement('div',{style:{display:"flex",alignItems:"baseline",gap:8,fontSize:12,color:"var(--text-secondary)"}},
+          React.createElement('span',{style:{width:10,height:10,borderRadius:2,background:bg,display:"inline-block",flex:"none",alignSelf:"center"}}),
+          React.createElement('span',null,label+": ",React.createElement('strong',{style:{color:"var(--text-primary)",fontWeight:600}},fmt$(val)),note?(" · "+note):""));
+        const z=v=>v?fmt$(v):"—";
+        const sellerStats=SELLERS.map(s=>{
+          const mine=invoices.filter(i=>i.seller===s);
+          return{s,ntp:byClient.filter(r=>r.seller===s).reduce((a,r)=>a+(r.ntp||0),0),inv:mine.reduce((a,i)=>a+i.amount,0),col:mine.reduce((a,i)=>a+collectedOf(i),0)};
+        });
+        const tmNames=byClient.filter(r=>r.tm).map(r=>r.c).join(", ");
+        const sRow=(label,val,color)=>React.createElement('div',{style:{display:"flex",justifyContent:"space-between",alignItems:"baseline",fontSize:13,padding:"3px 0"}},
+          React.createElement('span',{style:{color:"var(--text-secondary)"}},label),
+          React.createElement('span',{style:{fontWeight:500,color:color||"var(--text-primary)"}},fmt$(val)));
         return React.createElement('div',null,
           React.createElement('div',{style:{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(130px,1fr))",gap:10,marginBottom:"1rem"}},
             React.createElement(Card,{label:"Total invoiced",value:fmt$(total),sub:invoices.length+" invoices"}),
-            ...sellerTotals.map(({s,amt})=>React.createElement(Card,{key:s,label:s,value:fmt$(amt),vc:COLORS[s]}))
+            React.createElement(Card,{label:"Total collected",value:fmt$(collected),sub:paidCount+" of "+invoices.length+" invoices paid · "+Math.round(collected/total*100)+"% of invoiced",vc:"#3B6D11"})
           ),
+          React.createElement(ST,{c:"NTP vs. Invoiced vs. Collected"}),
+          React.createElement('div',{style:{background:"var(--bg-primary)",border:"1px solid var(--border)",borderRadius:"var(--radius-lg)",padding:"1rem",marginBottom:"1rem"}},
+            React.createElement('div',{style:{display:"flex",height:34,borderRadius:6,overflow:"hidden",border:"1px solid var(--border)"}},
+              seg(collected,"#00B050","#fff"),
+              seg(awaiting,"#FFD600","#222"),
+              seg(ntpLeft,"#E53935","#fff")
+            ),
+            React.createElement('div',{style:{display:"flex",flexDirection:"column",gap:5,marginTop:12}},
+              legend("#00B050","Collected",collected,Math.round(collected/total*100)+"% of invoiced"),
+              legend("#FFD600","Invoiced, not yet collected",awaiting,"total invoiced "+fmt$(total)),
+              legend("#E53935","NTP, not yet invoiced",ntpLeft,"fixed-price NTP "+fmt$(ntpTotal))
+            ),
+            React.createElement('div',{style:{fontSize:11,color:"var(--text-secondary)",marginTop:10,fontStyle:"italic"}},"NTP = approved quotes. T&M clients bill by the hour, so they have no NTP and are left out of the red segment.")
+          ),
+          React.createElement(ST,{c:"By seller"}),
+          React.createElement('div',{style:{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(190px,1fr))",gap:10,marginBottom:"0.5rem"}},
+            ...sellerStats.map(({s,ntp,inv,col})=>React.createElement('div',{key:s,style:{background:"var(--bg-secondary)",borderRadius:"var(--radius-md)",padding:"0.85rem 1rem"}},
+              React.createElement('div',{style:{fontSize:14,fontWeight:600,color:COLORS[s],marginBottom:6}},s),
+              sRow("NTP",ntp),
+              sRow("Invoiced",inv),
+              sRow("Collected",col,"#3B6D11")
+            ))
+          ),
+          React.createElement('div',{style:{fontSize:11,color:"var(--text-secondary)",marginBottom:"1rem",fontStyle:"italic"}},"NTP excludes T&M clients ("+tmNames+"), who bill by the hour."),
           React.createElement(ST,{c:"By client"}),
           React.createElement('div',{style:{background:"var(--bg-primary)",border:"1px solid var(--border)",borderRadius:"var(--radius-lg)",overflow:"hidden"}},
             React.createElement('table',{style:{width:"100%",borderCollapse:"collapse",fontSize:13}},
               React.createElement('thead',null,
                 React.createElement('tr',{style:{borderBottom:"1px solid var(--border)",background:"var(--bg-secondary)"}},
-                  ...["Client","Seller","Invoices","Total Billed"].map(h=>
+                  ...["Client","Seller","Invoices","NTP","Invoiced","Collected"].map(h=>
                     React.createElement('th',{key:h,style:{padding:"8px 14px",textAlign:h==="Client"||h==="Seller"?"left":"right",fontSize:11,fontWeight:500,color:"var(--text-secondary)",textTransform:"uppercase",letterSpacing:"0.05em"}},h)
                   )
                 )
@@ -981,9 +1048,18 @@ function App(){
                   React.createElement('td',{style:{padding:"10px 14px"}},
                     React.createElement('span',{style:{fontSize:11,background:COLORS[r.seller]+"22",color:COLORS[r.seller],borderRadius:999,padding:"2px 8px"}},r.seller)
                   ),
-                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",color:"var(--text-secondary)"}},r.invoices),
-                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:500}},fmt$(r.amt))
-                ))
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",color:"var(--text-secondary)"}},r.invoices||"—"),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right"}},r.ntp===null?"":fmt$(r.ntp)),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:500}},z(r.amt)),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:500,color:r.col?"#3B6D11":"var(--text-secondary)"}},z(r.col))
+                )),
+                React.createElement('tr',{style:{borderTop:"1px solid var(--border)",background:"var(--bg-secondary)"}},
+                  React.createElement('td',{style:{padding:"10px 14px",fontWeight:600},colSpan:2},"Total"),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",color:"var(--text-secondary)"}},invoices.length),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600}},fmt$(ntpTotal)),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600}},fmt$(total)),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600,color:"#3B6D11"}},fmt$(collected))
+                )
               )
             )
           )
