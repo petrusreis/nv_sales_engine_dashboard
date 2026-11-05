@@ -967,6 +967,7 @@ function App(){
       React.createElement('div',{style:{fontSize:12,color:"var(--text-secondary)",marginBottom:"0.75rem",lineHeight:1.6}},"Actual work invoiced to clients. Separate from quotes — this is money we've generated. T&M contracts (like CESG and EC Electric) are billed monthly and grow over time, so invoiced totals will exceed the original NTE quote amount. That's expected. Collected is cash received so far; partially paid invoices count only what has been received."),
       (()=>{
         const total=invoices.reduce((s,i)=>s+i.amount,0);
+        const CLR={ntp:{bar:"#9FD0F2",txt:"#2B7BB9",on:"#0B3A5E"},inv:{bar:"#FFE680",txt:"#B8860B",on:"#4A3A00"},col:{bar:"#00B050",txt:"#2E8B3E",on:"#fff"}};
         const collectedOf=i=>i.paid?(i.received!==undefined?i.received:i.amount):0;
         const collected=invoices.reduce((s,i)=>s+collectedOf(i),0);
         const paidCount=invoices.filter(i=>i.paid).length;
@@ -1005,20 +1006,21 @@ function App(){
           React.createElement('span',{style:{fontWeight:500,color:color||"var(--text-primary)"}},fmt$(val)));
         return React.createElement('div',null,
           React.createElement('div',{style:{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(130px,1fr))",gap:10,marginBottom:"1rem"}},
-            React.createElement(Card,{label:"Total invoiced",value:fmt$(total),sub:invoices.length+" invoices"}),
-            React.createElement(Card,{label:"Total collected",value:fmt$(collected),sub:paidCount+" of "+invoices.length+" invoices paid · "+Math.round(collected/total*100)+"% of invoiced",vc:"#3B6D11"})
+            React.createElement(Card,{label:"NTP",value:fmt$(ntpTotal),sub:"approved quotes, excl. T&M clients",vc:CLR.ntp.txt}),
+            React.createElement(Card,{label:"Total invoiced",value:fmt$(total),sub:invoices.length+" invoices",vc:CLR.inv.txt}),
+            React.createElement(Card,{label:"Total collected",value:fmt$(collected),sub:paidCount+" of "+invoices.length+" invoices paid · "+Math.round(collected/total*100)+"% of invoiced",vc:CLR.col.txt})
           ),
           React.createElement(ST,{c:"NTP vs. Invoiced vs. Collected"}),
           React.createElement('div',{style:{background:"var(--bg-primary)",border:"1px solid var(--border)",borderRadius:"var(--radius-lg)",padding:"1rem",marginBottom:"1rem"}},
             React.createElement('div',{style:{display:"flex",height:34,borderRadius:6,overflow:"hidden",border:"1px solid var(--border)"}},
-              seg(collected,"#00B050","#fff"),
-              seg(awaiting,"#FFD600","#222"),
-              seg(ntpLeft,"#E53935","#fff")
+              seg(collected,CLR.col.bar,CLR.col.on),
+              seg(awaiting,CLR.inv.bar,CLR.inv.on),
+              seg(ntpLeft,CLR.ntp.bar,CLR.ntp.on)
             ),
             React.createElement('div',{style:{display:"flex",flexDirection:"column",gap:5,marginTop:12}},
-              legend("#00B050","Collected",collected,Math.round(collected/total*100)+"% of invoiced"),
-              legend("#FFD600","Invoiced, not yet collected",awaiting,"total invoiced "+fmt$(total)),
-              legend("#E53935","NTP, not yet invoiced",ntpLeft,"fixed-price NTP "+fmt$(ntpTotal))
+              legend(CLR.col.bar,"Collected",collected,Math.round(collected/total*100)+"% of invoiced"),
+              legend(CLR.inv.bar,"Invoiced, not yet collected",awaiting,"total invoiced "+fmt$(total)),
+              legend(CLR.ntp.bar,"NTP, not yet invoiced",ntpLeft,"fixed-price NTP "+fmt$(ntpTotal))
             ),
             React.createElement('div',{style:{fontSize:11,color:"var(--text-secondary)",marginTop:10,fontStyle:"italic"}},"NTP = approved quotes. T&M clients bill by the hour, so they have no NTP and are left out of the red segment.")
           ),
@@ -1026,9 +1028,9 @@ function App(){
           React.createElement('div',{style:{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(190px,1fr))",gap:10,marginBottom:"0.5rem"}},
             ...sellerStats.map(({s,ntp,inv,col})=>React.createElement('div',{key:s,style:{background:"var(--bg-secondary)",borderRadius:"var(--radius-md)",padding:"0.85rem 1rem"}},
               React.createElement('div',{style:{fontSize:14,fontWeight:600,color:COLORS[s],marginBottom:6}},s),
-              sRow("NTP",ntp),
-              sRow("Invoiced",inv),
-              sRow("Collected",col,"#3B6D11")
+              sRow("NTP",ntp,CLR.ntp.txt),
+              sRow("Invoiced",inv,CLR.inv.txt),
+              sRow("Collected",col,CLR.col.txt)
             ))
           ),
           React.createElement('div',{style:{fontSize:11,color:"var(--text-secondary)",marginBottom:"1rem",fontStyle:"italic"}},"NTP excludes T&M clients ("+tmNames+"), who bill by the hour."),
@@ -1049,16 +1051,16 @@ function App(){
                     React.createElement('span',{style:{fontSize:11,background:COLORS[r.seller]+"22",color:COLORS[r.seller],borderRadius:999,padding:"2px 8px"}},r.seller)
                   ),
                   React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",color:"var(--text-secondary)"}},r.invoices||"—"),
-                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right"}},r.ntp===null?"":fmt$(r.ntp)),
-                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:500}},z(r.amt)),
-                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:500,color:r.col?"#3B6D11":"var(--text-secondary)"}},z(r.col))
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",color:CLR.ntp.txt}},r.ntp===null?"":fmt$(r.ntp)),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:500,color:r.amt?CLR.inv.txt:"var(--text-secondary)"}},z(r.amt)),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:500,color:r.col?CLR.col.txt:"var(--text-secondary)"}},z(r.col))
                 )),
                 React.createElement('tr',{style:{borderTop:"1px solid var(--border)",background:"var(--bg-secondary)"}},
                   React.createElement('td',{style:{padding:"10px 14px",fontWeight:600},colSpan:2},"Total"),
                   React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",color:"var(--text-secondary)"}},invoices.length),
-                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600}},fmt$(ntpTotal)),
-                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600}},fmt$(total)),
-                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600,color:"#3B6D11"}},fmt$(collected))
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600,color:CLR.ntp.txt}},fmt$(ntpTotal)),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600,color:CLR.inv.txt}},fmt$(total)),
+                  React.createElement('td',{style:{padding:"10px 14px",textAlign:"right",fontWeight:600,color:CLR.col.txt}},fmt$(collected))
                 )
               )
             )
