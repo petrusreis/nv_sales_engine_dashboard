@@ -237,6 +237,25 @@ const invoices = [
   {seller:"Murillo",client:"Moss",num:"0102026MOSS",type:"T&M",monthWork:"2026-10",monthInv:"2026-11",amount:6195,hours:177,paid:false},
   {seller:"Petrus",client:"Atlas Mechanical",num:"0032026ATLAS",type:"NTE",monthWork:"2026-10",monthInv:"2026-11",amount:11322.5,hours:323.5,paid:false},
   {seller:"Murillo",client:"Kalesnikoff",num:"0012026KLF",type:"NTE",monthWork:"2026-10",monthInv:"2026-11",amount:1925,hours:55,paid:true},
+  {seller:"Petrus",client:"ArcoMurray",num:"0112026ARCO",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:2242,hours:59,paid:false},
+  {seller:"Petrus",client:"ArcoMurray",num:"0122026ARCO",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:209,hours:5.5,paid:false},
+  {seller:"Petrus",client:"ArcoMurray",num:"0132026ARCO",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:1653,hours:43.5,paid:false},
+  {seller:"Petrus",client:"CESG",num:"0162026CESG",type:"T&M",monthWork:"2026-11",monthInv:"2026-12",amount:9234,hours:243,paid:false},
+  {seller:"Petrus",client:"CESG",num:"0172026CESG",type:"T&M",monthWork:"2026-11",monthInv:"2026-12",amount:12901,hours:339.5,paid:false},
+  {seller:"Murillo",client:"EC Electric",num:"0132026EC",type:"T&M",monthWork:"2026-11",monthInv:"2026-12",amount:58968,hours:1404,paid:false},
+  {seller:"Murillo",client:"EC Electric",num:"0142026EC",type:"T&M",monthWork:"2026-11",monthInv:"2026-12",amount:42021,hours:1000.5,paid:false},
+  {seller:"Petrus",client:"Component Assembly Systems",num:"0072026CAS",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:13020,hours:325.5,paid:false},
+  {seller:"Petrus",client:"Component West",num:"0022026CW",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:3540,hours:88.5,paid:false},
+  {seller:"Petrus",client:"Component West",num:"0032026CW",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:560,hours:14,paid:false},
+  {seller:"Petrus",client:"Component West",num:"0042026CW",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:340,hours:8.5,paid:false},
+  {seller:"Petrus",client:"Component West",num:"0052026CW",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:400,hours:10,paid:false},
+  {seller:"Petrus",client:"Component West",num:"0062026CW",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:26520,hours:663,paid:false},
+  {seller:"Murillo",client:"Moss",num:"0112026MOSS",type:"T&M",monthWork:"2026-11",monthInv:"2026-12",amount:15925,hours:455,paid:false},
+  {seller:"Giuseppe",client:"K&S Air Conditioning",num:"0032026KS",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:1400,hours:40,paid:false},
+  {seller:"Petrus",client:"Atlas Mechanical",num:"0042026ATLAS",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:13982.5,hours:399.5,paid:false},
+  {seller:"Murillo",client:"Kalesnikoff",num:"0022026KLF",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:9485,hours:271,paid:false},
+  {seller:"Giuseppe",client:"Kast Construction",num:"0012026KC",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:9918,hours:261,paid:false},
+  {seller:"Giuseppe",client:"Kast Construction",num:"0022026KC",type:"NTE",monthWork:"2026-11",monthInv:"2026-12",amount:6878,hours:181,paid:false},
 ];
 
 const pipelines = [
@@ -293,85 +312,85 @@ const quotes = [
   {client:"CESG",project:"DFW Terminal C",svc:"EL",amount:345572,date:"2026-01-09",status:"Approved",award:"Awarded",seller:"Petrus"},
   {client:"TempCon",project:"Lawrence Middle School",svc:"GS",amount:39680,date:"2025-09-15",status:"Lost",award:"Awarded",seller:"Petrus"},
   {client:"KREIT",project:"Spool Sheets Test Estimate",svc:"PL",amount:3360,date:"2025-10-07",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"Right Way PL",project:"1755 JFK Causeway",svc:"PL",amount:186900,date:"2025-10-31",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"RLP Mechanical",project:"Frankford Middle School Kitchen",svc:"PL",amount:57225,date:"2025-11-18",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Mable Ave Assisted Living",svc:"PL",amount:84000,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Merced Self Storage",svc:"PL",amount:3325,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Amazon SSJ2",svc:"PL",amount:21000,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Denair Elementary HVAC",svc:"PL",amount:10500,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"North Palisade 300 Whitney",svc:"PL",amount:10500,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Planada ES New Library",svc:"PL",amount:10500,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"EquipmentShare",svc:"PL",amount:14700,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"MCOE Los Banos VCS",svc:"PL",amount:5250,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"MCOE Merced VCS",svc:"PL",amount:7000,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Village of Hope Bldg 5",svc:"PL",amount:27825,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Village of Hope Bldg 4",svc:"PL",amount:12250,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Tuolumne County Child Office",svc:"PL",amount:4550,date:"2025-12-02",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Atlas Mechanical",project:"USD Campus",svc:"PL",amount:164150,date:"2025-12-11",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Atlas Mechanical",project:"Symphony Park Parcel E",svc:"PL",amount:187950,date:"2025-12-11",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Atlas Mechanical",project:"Hines Riverwalk Bldg A-D",svc:"PL",amount:307440,date:"2025-12-11",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"SCA University",svc:"PL",amount:98000,date:"2025-12-11",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"San Diego Freedom Ranch",svc:"PL",amount:201600,date:"2025-12-11",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Terry P Bradley Edu Center",svc:"PL",amount:154000,date:"2025-12-12",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"New Bus Maintenance",svc:"PL",amount:10500,date:"2025-12-12",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Fresno Chaffee Zoo Facility",svc:"PL",amount:17550,date:"2025-12-22",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Eagle Hamilton K-89 Gym HVAC",svc:"PL",amount:11700,date:"2025-12-22",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"UOP Jie Du Inn",svc:"PL",amount:33735,date:"2025-12-22",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Eagle Food Link Tulare",svc:"PL",amount:11310,date:"2025-12-22",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"Right Way PL",project:"1755 JFK Causeway",svc:"PL",amount:186900,date:"2025-10-31",status:"Lost",award:"Bid List",seller:"Petrus"},
+  {client:"RLP Mechanical",project:"Frankford Middle School Kitchen",svc:"PL",amount:57225,date:"2025-11-18",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Mable Ave Assisted Living",svc:"PL",amount:84000,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Merced Self Storage",svc:"PL",amount:3325,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Amazon SSJ2",svc:"PL",amount:21000,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Denair Elementary HVAC",svc:"PL",amount:10500,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"North Palisade 300 Whitney",svc:"PL",amount:10500,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Planada ES New Library",svc:"PL",amount:10500,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"EquipmentShare",svc:"PL",amount:14700,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"MCOE Los Banos VCS",svc:"PL",amount:5250,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"MCOE Merced VCS",svc:"PL",amount:7000,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Village of Hope Bldg 5",svc:"PL",amount:27825,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Village of Hope Bldg 4",svc:"PL",amount:12250,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Tuolumne County Child Office",svc:"PL",amount:4550,date:"2025-12-02",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Atlas Mechanical",project:"USD Campus",svc:"PL",amount:164150,date:"2025-12-11",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"Atlas Mechanical",project:"Symphony Park Parcel E",svc:"PL",amount:187950,date:"2025-12-11",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"Atlas Mechanical",project:"Hines Riverwalk Bldg A-D",svc:"PL",amount:307440,date:"2025-12-11",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"ICS Industrial",project:"SCA University",svc:"PL",amount:98000,date:"2025-12-11",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"ICS Industrial",project:"San Diego Freedom Ranch",svc:"PL",amount:201600,date:"2025-12-11",status:"Lost",award:"Warm Bid",seller:"Petrus"},
+  {client:"Modern Air",project:"Terry P Bradley Edu Center",svc:"PL",amount:154000,date:"2025-12-12",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"New Bus Maintenance",svc:"PL",amount:10500,date:"2025-12-12",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Fresno Chaffee Zoo Facility",svc:"PL",amount:17550,date:"2025-12-22",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Eagle Hamilton K-89 Gym HVAC",svc:"PL",amount:11700,date:"2025-12-22",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"UOP Jie Du Inn",svc:"PL",amount:33735,date:"2025-12-22",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Eagle Food Link Tulare",svc:"PL",amount:11310,date:"2025-12-22",status:"Issued",award:"Bid List",seller:"Petrus"},
   {client:"Skyline Construction",project:"Ethos San Marcos",svc:"FR",amount:43680,date:"2026-01-07",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Washington Academic MS Cafe",svc:"PL",amount:19110,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"New Admin Facility Expansion",svc:"PL",amount:154986,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Save Mart TI-Macteca",svc:"PL",amount:31200,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Tripoint Logistics Center",svc:"PL",amount:13200,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"BH Fresno",svc:"PL",amount:76050,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Central Library Ceiling Upgrade",svc:"PL",amount:23010,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Central Valley HS Phase 2",svc:"PL",amount:12870,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"CCC Health & Psych Remodel",svc:"PL",amount:27300,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Community Day School (Brown)",svc:"PL",amount:15600,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Community Day School (Kumetat)",svc:"PL",amount:16770,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"Campus Point PS1",svc:"PL",amount:54600,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"Mission Bay Family Health Ctr",svc:"PL",amount:153270,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"Seaworld Bayside Restaurant",svc:"PL",amount:140790,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"Monte Vista Apartments",svc:"PL",amount:257010,date:"2026-01-08",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"Modern Air",project:"Washington Academic MS Cafe",svc:"PL",amount:19110,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"New Admin Facility Expansion",svc:"PL",amount:154986,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Save Mart TI-Macteca",svc:"PL",amount:31200,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Tripoint Logistics Center",svc:"PL",amount:13200,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"BH Fresno",svc:"PL",amount:76050,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Central Library Ceiling Upgrade",svc:"PL",amount:23010,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Central Valley HS Phase 2",svc:"PL",amount:12870,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"CCC Health & Psych Remodel",svc:"PL",amount:27300,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Community Day School (Brown)",svc:"PL",amount:15600,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Community Day School (Kumetat)",svc:"PL",amount:16770,date:"2026-01-08",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"ICS Industrial",project:"Campus Point PS1",svc:"PL",amount:54600,date:"2026-01-08",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"ICS Industrial",project:"Mission Bay Family Health Ctr",svc:"PL",amount:153270,date:"2026-01-08",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"ICS Industrial",project:"Seaworld Bayside Restaurant",svc:"PL",amount:140790,date:"2026-01-08",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"ICS Industrial",project:"Monte Vista Apartments",svc:"PL",amount:257010,date:"2026-01-08",status:"Issued",award:"Warm Bid",seller:"Petrus"},
   {client:"Brighton Ventures",project:"Ten Mile Crossing",svc:"FR",amount:247800,date:"2026-01-08",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Health & Psych Services Remodel",svc:"PL",amount:14600,date:"2026-01-27",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"COS University Center",svc:"PL",amount:85500,date:"2026-01-27",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"CUSD SSSA & Police Services",svc:"PL",amount:17000,date:"2026-01-27",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Merced City SD MARS-ELOP",svc:"PL",amount:34200,date:"2026-01-27",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"New Admin Facility Expansion v2",svc:"PL",amount:85880,date:"2026-01-27",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Central Library Ceiling v2",svc:"PL",amount:18200,date:"2026-01-27",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Save Mart TI-Manteca v2",svc:"PL",amount:15000,date:"2026-01-27",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Alberta Martone ES",svc:"PL",amount:0,date:"2026-01-27",status:"Not Issued",award:"Awarded",seller:"Petrus"},
+  {client:"Modern Air",project:"Health & Psych Services Remodel",svc:"PL",amount:14600,date:"2026-01-27",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"COS University Center",svc:"PL",amount:85500,date:"2026-01-27",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"CUSD SSSA & Police Services",svc:"PL",amount:17000,date:"2026-01-27",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Merced City SD MARS-ELOP",svc:"PL",amount:34200,date:"2026-01-27",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"New Admin Facility Expansion v2",svc:"PL",amount:85880,date:"2026-01-27",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Central Library Ceiling v2",svc:"PL",amount:18200,date:"2026-01-27",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Save Mart TI-Manteca v2",svc:"PL",amount:15000,date:"2026-01-27",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Alberta Martone ES",svc:"PL",amount:0,date:"2026-01-27",status:"Not Issued",award:"Bid List",seller:"Petrus"},
   {client:"Atlas Mechanical",project:"Belmont Encinitas",svc:"PL",amount:78750,date:"2026-02-05",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"Fusion Electric",project:"Community Center & Events",svc:"EL",amount:52782,date:"2026-02-05",status:"Lost",award:"Awarded",seller:"Petrus"},
+  {client:"Fusion Electric",project:"Community Center & Events",svc:"EL",amount:52782,date:"2026-02-05",status:"Lost",award:"Bid List",seller:"Petrus"},
   {client:"Florida Mechanical",project:"District 19 Medical Examiners",svc:"PL",amount:41040,date:"2026-02-09",status:"Lost",award:"Awarded",seller:"Petrus"},
   {client:"Hedrick Brothers",project:"19 Indian Creek",svc:"GS",amount:39200,date:"2026-02-09",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Amazon OGS9 Visalia",svc:"PL",amount:26600,date:"2026-02-11",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"Modern Air",project:"Amazon OGS9 Visalia",svc:"PL",amount:26600,date:"2026-02-11",status:"Issued",award:"Bid List",seller:"Petrus"},
   {client:"Tropic Mechanical",project:"Broward Health MOB",svc:"PL",amount:154700,date:"2026-02-11",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"GVHC Le Grand",svc:"PL",amount:18025,date:"2026-02-13",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Cape Coral Animal Shelter II",svc:"PL",amount:41040,date:"2026-02-19",status:"Not Issued",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Baycare South Tampa",svc:"PL",amount:37240,date:"2026-02-19",status:"Not Issued",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Calusa Country Club",svc:"PL",amount:42180,date:"2026-02-23",status:"Not Issued",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Palazzo (The Tides)",svc:"PL",amount:28310,date:"2026-02-25",status:"Not Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Tulare UHS Shop Bldg",svc:"PL",amount:7600,date:"2026-02-25",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Modern Air",project:"Amazon OAK5 Sortation Center",svc:"PL",amount:7600,date:"2026-02-25",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"2020 PL",project:"485 Long Beach Blvd",svc:"PL",amount:67200,date:"2026-02-25",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"CESG",project:"UTA University Center",svc:"EL",amount:80408,date:"2026-03-04",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"Allian",svc:"PL",amount:61950,date:"2026-03-10",status:"Not Issued",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"Davis Reed",svc:"PL",amount:86450,date:"2026-03-10",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"Modern Air",project:"GVHC Le Grand",svc:"PL",amount:18025,date:"2026-02-13",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Cape Coral Animal Shelter II",svc:"PL",amount:41040,date:"2026-02-19",status:"Not Issued",award:"Bid List",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Baycare South Tampa",svc:"PL",amount:37240,date:"2026-02-19",status:"Not Issued",award:"Bid List",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Calusa Country Club",svc:"PL",amount:42180,date:"2026-02-23",status:"Not Issued",award:"Bid List",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Palazzo (The Tides)",svc:"PL",amount:28310,date:"2026-02-25",status:"Not Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Tulare UHS Shop Bldg",svc:"PL",amount:7600,date:"2026-02-25",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Modern Air",project:"Amazon OAK5 Sortation Center",svc:"PL",amount:7600,date:"2026-02-25",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"2020 PL",project:"485 Long Beach Blvd",svc:"PL",amount:67200,date:"2026-02-25",status:"Lost",award:"Warm Bid",seller:"Petrus"},
+  {client:"CESG",project:"UTA University Center",svc:"EL",amount:80408,date:"2026-03-04",status:"Lost",award:"Warm Bid",seller:"Petrus"},
+  {client:"ICS Industrial",project:"Allian",svc:"PL",amount:61950,date:"2026-03-10",status:"Not Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"ICS Industrial",project:"Davis Reed",svc:"PL",amount:86450,date:"2026-03-10",status:"Issued",award:"Warm Bid",seller:"Petrus"},
   {client:"JND Mechanical",project:"Fairfield Ave Apartments",svc:"PL",amount:62964,date:"2026-03-10",status:"Lost",award:"Awarded",seller:"Petrus"},
   {client:"2020 PL",project:"2120 Main St The Seacliff",svc:"PL",amount:84480,date:"2026-04-02",status:"Lost",award:"Awarded",seller:"Petrus"},
   {client:"Malek Mechanical",project:"Banquete ISD",svc:"PL",amount:240584,date:"2026-04-03",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"VA Clinic",svc:"PL",amount:129920,date:"2026-03-30",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Siesta Promenade",svc:"PL",amount:93000,date:"2026-04-01",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Convivial LifeStar Living",svc:"PL",amount:285000,date:"2026-04-01",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"Reyes La Admin",svc:"PL",amount:198740,date:"2026-04-14",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"ICS Industrial",project:"VA Clinic",svc:"PL",amount:129920,date:"2026-03-30",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Siesta Promenade",svc:"PL",amount:93000,date:"2026-04-01",status:"Issued",award:"Warm Bid",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Convivial LifeStar Living",svc:"PL",amount:285000,date:"2026-04-01",status:"Lost",award:"Warm Bid",seller:"Petrus"},
+  {client:"ICS Industrial",project:"Reyes La Admin",svc:"PL",amount:198740,date:"2026-04-14",status:"Issued",award:"Warm Bid",seller:"Petrus"},
   {client:"ICS Industrial",project:"Carlsbad by the Sea",svc:"PL",amount:108150,date:"2026-04-22",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"ICS Industrial",project:"The Verb Hotel",svc:"PL",amount:113750,date:"2026-04-22",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"ICS Industrial",project:"The Verb Hotel",svc:"PL",amount:113750,date:"2026-04-22",status:"Issued",award:"Warm Bid",seller:"Petrus"},
   {client:"ArcoMurray",project:"Westlake Residential",svc:"FR",amount:26030,date:"2026-04-21",status:"Approved",award:"Awarded",seller:"Petrus"},
   {client:"Component Assembly",project:"343 Madison",svc:"FR",amount:23256,date:"2026-04-22",status:"Approved",award:"Awarded",seller:"Petrus"},
   {client:"Muller Construction",project:"Sandy Beach FRP",svc:"GS",amount:1900,date:"2026-05-01",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Somar Residences",svc:"FR",amount:41800,date:"2026-05-01",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Somar Residences",svc:"FR",amount:41800,date:"2026-05-01",status:"Issued",award:"Bid List",seller:"Petrus"},
   {client:"Thornton Construction",project:"Casa Cuba",svc:"GS",amount:175332,date:"2026-04-23",status:"Lost",award:"Awarded",seller:"Murillo"},
   {client:"Coastal Construction",project:"South Bank Residences",svc:"FR",amount:77885,date:"2026-05-01",status:"Lost",award:"Awarded",seller:"Murillo"},
   {client:"EC Electric",project:"T&M — 16 Modelers (Prefab)",svc:"EL",amount:204078,date:"2026-04-20",status:"Approved",award:"Awarded",seller:"Murillo"},
@@ -380,11 +399,11 @@ const quotes = [
   {client:"Moss & Associates",project:"Westside Village",svc:"PL",amount:22800,date:"2026-05-13",status:"Lost",award:"Awarded",seller:"Murillo"},
   {client:"Moss & Associates",project:"Westside Village (Plumbing)",svc:"PL",amount:18600,date:"2026-05-13",status:"Approved",award:"Awarded",seller:"Murillo"},
   {client:"Sunshine State Plumbing",project:"South Bank Residences",svc:"PL",amount:86800,date:"2026-05-14",status:"Lost",award:"Awarded",seller:"Murillo"},
-  {client:"JND Mechanical",project:"Nautilus South Condo",svc:"PL",amount:8050,date:"2026-05-04",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Nautilus South Condo",svc:"PL",amount:8050,date:"2026-05-04",status:"Issued",award:"Bid List",seller:"Petrus"},
   {client:"RTL Construction",project:"Datacenter 1",svc:"FR",amount:28080,date:"2026-05-19",status:"Issued",award:"Bid List",seller:"Giuseppe"},
   {client:"Rightway Plumbing",project:"WBP Hotel",svc:"PL",amount:128000,date:"2026-05-15",status:"Lost",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Epique Condo",svc:"PL",amount:107100,date:"2026-05-19",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"Malek Mechanical",project:"Bay Area Bed Expansion",svc:"PL",amount:133500,date:"2026-05-28",status:"Issued",award:"Awarded",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Epique Condo",svc:"PL",amount:107100,date:"2026-05-19",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"Malek Mechanical",project:"Bay Area Bed Expansion",svc:"PL",amount:133500,date:"2026-05-28",status:"Issued",award:"Bid List",seller:"Petrus"},
   {client:"Thornton Construction",project:"FIU CasaCuba",svc:"GS",amount:183558,date:"2026-04-22",status:"Lost",award:"Awarded",seller:"Murillo"},
   {client:"Moss & Associates",project:"Westside Village (Mechanical)",svc:"PL",amount:4200,date:"2026-05-28",status:"Approved",award:"Awarded",seller:"Murillo"},
   {client:"Mark III Construction",project:"Nippon Shokken",svc:"PL",amount:117000,date:"2026-04-27",status:"Lost",award:"Awarded",seller:"Petrus"},
@@ -401,10 +420,10 @@ const quotes = [
   {client:"McDonald Air",project:"Lake CI Modernization",svc:"PL",amount:99940,date:"2026-07-13",status:"Issued",award:"Bid List",seller:"Giuseppe"},
   {client:"McDonald Air",project:"The Learning Experience Pt St Lucie",svc:"PL",amount:9500,date:"2026-07-14",status:"Issued",award:"Bid List",seller:"Giuseppe"},
   {client:"Johnson & Jordan",project:"New London Hospital",svc:"PL",amount:178600,date:"2026-07-14",status:"Issued",award:"Bid List",seller:"Murillo"},
-  {client:"JND Mechanical",project:"1000 Bota",svc:"PL",amount:88160,date:"2026-07-16",status:"Lost",award:"Awarded",seller:"Petrus"},
+  {client:"JND Mechanical",project:"1000 Bota",svc:"PL",amount:88160,date:"2026-07-16",status:"Lost",award:"Warm Bid",seller:"Petrus"},
   {client:"JND Mechanical",project:"Tampa Heights",svc:"PL",amount:25600,date:"2026-11-05",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"JND Mechanical",project:"Avenue 1000",svc:"PL",amount:88160,date:"2026-07-17",status:"Issued",award:"Awarded",seller:"Petrus"},
-  {client:"20/20 Plumbing",project:"City Ventures South Gate 1",svc:"PL",amount:41600,date:"2026-07-17",status:"Lost",award:"Awarded",seller:"Petrus"},
+  {client:"JND Mechanical",project:"Avenue 1000",svc:"PL",amount:88160,date:"2026-07-17",status:"Issued",award:"Bid List",seller:"Petrus"},
+  {client:"20/20 Plumbing",project:"City Ventures South Gate 1",svc:"PL",amount:41600,date:"2026-07-17",status:"Lost",award:"Bid List",seller:"Petrus"},
   {client:"McDonald Air",project:"Oakley Health & Rehabilitation",svc:"PL",amount:45500,date:"2026-07-24",status:"Issued",award:"Bid List",seller:"Giuseppe"},
   {client:"McDonald Air",project:"TJ Maxx Distribution Center",svc:"PL",amount:10500,date:"2026-07-27",status:"Issued",award:"Bid List",seller:"Giuseppe"},
   {client:"Hedricks Brothers",project:"Hilltop Gardens",svc:"GS",amount:13880,date:"2026-07-27",status:"Approved",award:"Awarded",seller:"Petrus"},
@@ -565,6 +584,7 @@ function App(){
   const [showPwModal,setShowPwModal]=useState(false);
   const [pwInput,setPwInput]=useState("");
   const [pwError,setPwError]=useState(false);
+  const [pwTarget,setPwTarget]=useState("money");
 
   const isAllTime = period.type==="alltime";
 
@@ -675,13 +695,14 @@ function App(){
   };
   const prevCycle = getPrevCycle();
   const handleTopTab = (t) => {
-    if(t==="money"&&!unlocked){ setShowPwModal(true); return; }
+    if((t==="money"||t==="effort")&&!unlocked){ setPwTarget(t); setShowPwModal(true); return; }
     setTopTab(t);
     if(t==="sales"&&!["activity","pipeline"].includes(tab)) setTab("activity");
     if(t==="money"&&!["quotes","revenue"].includes(tab)) setTab("quotes");
+    if(t==="effort") setTab("effort");
   };
   const handlePassword = () => {
-    if(pwInput==="SLAVAUKRAINI"){ setUnlocked(true); setShowPwModal(false); setPwInput(""); setPwError(false); setTopTab("money"); setTab("quotes"); }
+    if(pwInput==="SLAVAUKRAINI"){ setUnlocked(true); setShowPwModal(false); setPwInput(""); setPwError(false); setTopTab(pwTarget); setTab(pwTarget==="money"?"quotes":"effort"); }
     else { setPwError(true); setPwInput(""); }
   };
 
@@ -730,7 +751,8 @@ function App(){
     // Top-level nav
     React.createElement('div',{style:{display:"flex",gap:4,marginBottom:"1rem",borderBottom:"2px solid var(--border)",paddingBottom:0}},
       React.createElement('button',{onClick:()=>handleTopTab("sales"),style:{fontSize:14,fontWeight:600,padding:"10px 22px",border:"none",borderBottom:topTab==="sales"?"3px solid var(--text-primary)":"3px solid transparent",marginBottom:-2,background:"transparent",color:topTab==="sales"?"var(--text-primary)":"var(--text-secondary)",cursor:"pointer",letterSpacing:"0.02em"}},"SALES EFFORTS"),
-      React.createElement('button',{onClick:()=>handleTopTab("money"),style:{fontSize:14,fontWeight:600,padding:"10px 22px",border:"none",borderBottom:topTab==="money"?"3px solid var(--text-primary)":"3px solid transparent",marginBottom:-2,background:"transparent",color:topTab==="money"?"var(--text-primary)":"var(--text-secondary)",cursor:"pointer",letterSpacing:"0.02em"}},unlocked?"MONEY 💰":"MONEY 🔒")
+      React.createElement('button',{onClick:()=>handleTopTab("money"),style:{fontSize:14,fontWeight:600,padding:"10px 22px",border:"none",borderBottom:topTab==="money"?"3px solid var(--text-primary)":"3px solid transparent",marginBottom:-2,background:"transparent",color:topTab==="money"?"var(--text-primary)":"var(--text-secondary)",cursor:"pointer",letterSpacing:"0.02em"}},unlocked?"MONEY 💰":"MONEY 🔒"),
+      React.createElement('button',{onClick:()=>handleTopTab("effort"),style:{fontSize:14,fontWeight:600,padding:"10px 22px",border:"none",borderBottom:topTab==="effort"?"3px solid var(--text-primary)":"3px solid transparent",marginBottom:-2,background:"transparent",color:topTab==="effort"?"var(--text-primary)":"var(--text-secondary)",cursor:"pointer",letterSpacing:"0.02em"}},unlocked?"EFFORT → REVENUE":"EFFORT → REVENUE 🔒")
     ),
 
     // Sub-tabs + period filters (Sales Efforts only)
@@ -1059,7 +1081,7 @@ function App(){
               legend(CLR.inv.bar,"Invoiced, not yet collected",awaiting,"total invoiced "+fmt$(total)),
               legend(CLR.ntp.bar,"NTP, not yet invoiced",ntpLeft,"fixed-price NTP "+fmt$(ntpTotal))
             ),
-            React.createElement('div',{style:{fontSize:11,color:"var(--text-secondary)",marginTop:10,fontStyle:"italic"}},"NTP = approved quotes. T&M clients bill by the hour, so they have no NTP and are left out of the red segment.")
+            React.createElement('div',{style:{fontSize:11,color:"var(--text-secondary)",marginTop:10,fontStyle:"italic"}},"NTP = approved quotes. T&M clients bill by the hour, so they have no NTP and are left out of the light blue segment.")
           ),
           React.createElement(ST,{c:"By seller"}),
           React.createElement('div',{style:{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(190px,1fr))",gap:10,marginBottom:"0.5rem"}},
@@ -1105,6 +1127,81 @@ function App(){
         );
       })()
     ),
+
+    // EFFORT -> REVENUE TAB (team-wide)
+    topTab==="effort"&&(()=>{
+      const CLR={ntp:"#2B7BB9",inv:"#B8860B",col:"#2E8B3E"};
+      const collectedOf=i=>i.paid?(i.received!==undefined?i.received:i.amount):0;
+      const collected=invoices.reduce((s,i)=>s+collectedOf(i),0);
+      const invoiced=invoices.reduce((s,i)=>s+i.amount,0);
+      const approvedQ=quotes.filter(q=>q.status==="Approved");
+      const ntpAll=approvedQ.reduce((s,q)=>s+q.amount,0);
+      const amts=approvedQ.map(q=>q.amount).sort((x,y)=>x-y);
+      const mid=amts.length>>1;
+      const median=amts.length?(amts.length%2?amts[mid]:(amts[mid-1]+amts[mid])/2):0;
+      const calls=SELLERS.reduce((s,n)=>s+allTimeTotals[n].calls,0);
+      const dealsN=SELLERS.reduce((s,n)=>s+allTimeTotals[n].deals,0);
+      const qN=quotes.length, wonN=approvedQ.length;
+      const per=n=>n?Math.round(calls/n).toLocaleString():"—";
+      const V=(t,c)=>React.createElement('strong',{style:{color:c||"var(--text-primary)",fontWeight:600}},t);
+      const line=(...kids)=>React.createElement('div',{style:{background:"var(--bg-secondary)",borderRadius:"var(--radius-md)",padding:"0.9rem 1.1rem",fontSize:15,lineHeight:1.5,color:"var(--text-primary)"}},...kids);
+      const pct=v=>v===null?"—":Math.round(v*100)+"%";
+      const stat=(qs)=>{
+        const w=qs.filter(q=>q.status==="Approved"), l=qs.filter(q=>q.status==="Lost");
+        const wv=w.reduce((s,q)=>s+q.amount,0), lv=l.reduce((s,q)=>s+q.amount,0);
+        return{n:qs.length,w:w.length,l:l.length,o:qs.length-w.length-l.length,rate:(w.length+l.length)?w.length/(w.length+l.length):null,wv,rateV:(wv+lv)?wv/(wv+lv):null};
+      };
+      const stageRows=["Awarded","Warm Bid","Bid List"].map(k=>Object.assign({k},stat(quotes.filter(q=>q.award===k))));
+      const SVC={FR:"Framing",EL:"Electrical",PL:"Plumbing",GS:"General Coordination",MH:"Mechanical (HVAC)"};
+      const svcRows=[...new Set(quotes.map(q=>q.svc))].map(k=>Object.assign({k:SVC[k]||k},stat(quotes.filter(q=>q.svc===k)))).sort((a,b)=>b.wv-a.wv);
+      const th=(h,left)=>React.createElement('th',{key:h,style:{padding:"8px 14px",textAlign:left?"left":"right",fontSize:11,fontWeight:500,color:"var(--text-secondary)",textTransform:"uppercase",letterSpacing:"0.04em"}},h);
+      const td=(v,o)=>React.createElement('td',{style:Object.assign({padding:"10px 14px",textAlign:"right"},o||{})},v);
+      const winTable=(title,rows)=>React.createElement('div',{style:{background:"var(--bg-primary)",border:"1px solid var(--border)",borderRadius:"var(--radius-lg)",overflow:"hidden",marginBottom:"0.5rem"}},
+        React.createElement('table',{style:{width:"100%",borderCollapse:"collapse",fontSize:13}},
+          React.createElement('thead',null,React.createElement('tr',{style:{borderBottom:"1px solid var(--border)",background:"var(--bg-secondary)"}},
+            th(title,true),th("Quotes"),th("Won"),th("Lost"),th("Open"),th("Win rate"),th("Won $"))),
+          React.createElement('tbody',null,...rows.map((r,i)=>React.createElement('tr',{key:r.k,style:{borderBottom:i<rows.length-1?"1px solid var(--border)":"none"}},
+            React.createElement('td',{style:{padding:"10px 14px",fontWeight:500}},r.k),
+            td(r.n,{color:"var(--text-secondary)"}),
+            td(r.w,{color:CLR.col,fontWeight:500}),
+            td(r.l,{color:"var(--text-secondary)"}),
+            td(r.o,{color:"var(--text-secondary)"}),
+            td(pct(r.rate),{fontWeight:600}),
+            td(r.wv?fmt$(r.wv):"—",{color:r.wv?CLR.col:"var(--text-secondary)",fontWeight:500}))))));
+      const note=t=>React.createElement('div',{style:{fontSize:11,color:"var(--text-secondary)",marginBottom:"0.5rem",fontStyle:"italic"}},t);
+      const aw=stageRows[0];
+      return React.createElement('div',null,
+        React.createElement('div',{style:{fontSize:12,color:"var(--text-secondary)",marginBottom:"0.75rem",lineHeight:1.6}},"How our sales effort turns into revenue. Team-wide, all time."),
+        React.createElement(ST,{c:"What it takes"}),
+        React.createElement('div',{style:{display:"flex",flexDirection:"column",gap:8}},
+          line("We make ",V(per(dealsN)+" calls")," to create ",V("1")," deal."),
+          line("We make ",V(per(qN)+" calls")," to send ",V("1")," quote."),
+          line("We make ",V(per(wonN)+" calls")," to get ",V("1")," win."),
+          line("About ",V(Math.round(qN/Math.max(wonN,1))+" quotes")," sent to get ",V("1")," win.")
+        ),
+        React.createElement(ST,{c:"What a call is worth"}),
+        React.createElement('div',{style:{display:"flex",flexDirection:"column",gap:8}},
+          line("Every call generates us ",V(fmt$(Math.round(ntpAll/calls)),CLR.ntp)," in approved NTP."),
+          line("Every call generates us ",V(fmt$(Math.round(invoiced/calls)),CLR.inv)," in invoices."),
+          line("Every call generates us ",V(fmt$(Math.round(collected/calls)),CLR.col)," in collected cash."),
+          line("Every 100 calls generate ",V(fmt$(Math.round(ntpAll/calls*100)),CLR.ntp)," in approved NTP."),
+          line("The average approved quote is ",V(fmt$(Math.round(ntpAll/Math.max(wonN,1))),CLR.ntp)," (median ",V(fmt$(Math.round(median)),CLR.ntp),").")
+        ),
+        note("Calls are team-wide and all time. Quote counts include revisions and alternates, so calls per quote is approximate."),
+        React.createElement(ST,{c:"What closes"}),
+        React.createElement('div',{style:{display:"flex",flexDirection:"column",gap:8}},
+          line(V(pct(aw.rate))," of decided Awarded quotes become wins (",V(aw.w+" won")," of ",V(String(aw.w+aw.l))," decided)."),
+          line("Awarded quotes bring in ",V(fmt$(aw.wv),CLR.col)," in won NTP. Warm Bid and Bid List have ",V("$0")," so far, with ",V(String(stageRows[1].o+stageRows[2].o))," quotes still open."),
+          line("By service, ",V(svcRows[0].k)," has won the most (",V(fmt$(svcRows[0].wv),CLR.col),", ",V(pct(svcRows[0].rate))," win rate).")
+        ),
+        React.createElement(ST,{c:"Win rate by award stage"}),
+        winTable("Award stage",stageRows),
+        note("Win rate = won ÷ (won + lost). Open quotes are not counted, so Bid List and Warm Bid rates will move as those quotes get decided."),
+        React.createElement(ST,{c:"Win rate by service"}),
+        winTable("Service",svcRows),
+        note("Won $ is approved quote value.")
+      );
+    })(),
 
 
   );
